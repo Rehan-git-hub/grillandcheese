@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grill & Cheese — Fraser Town</title>
+  <meta name="description" content="Cheesy pasta, loaded burgers, and grilled plates out of a small Fraser Town kitchen. Order on Swiggy or come sit down." />
+  <meta name="keywords" content="Grill and Cheese, Fraser Town restaurant, comfort food Bangalore, burger, pasta, cafe" />
+  <meta property="og:title" content="Grill & Cheese — Fraser Town" />
+  <meta property="og:description" content="Cheesy pasta, loaded burgers, and grilled plates out of a small Fraser Town kitchen." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Public+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─────────────────────────────────────────────
+       NAV
+  ───────────────────────────────────────────── -->
+  <header class="nav" role="banner">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo" aria-label="Grill &amp; Cheese home">
+        Grill&nbsp;&amp;&nbsp;Cheese
+      </a>
+      <nav class="nav__links" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#location">Find Us</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="#location" class="btn btn--outline btn--sm" id="nav-findus-btn">Find Us</a>
+        <a href="https://www.swiggy.com/city/bangalore/the-grill-and-cheese-cafe-frazer-town-central-bangalore-rest269113" target="_blank" rel="noopener noreferrer" class="btn btn--filled-yellow btn--sm" id="nav-order-btn">Order</a>
+      </div>
+      <!-- Mobile hamburger -->
+      <button class="nav__hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile drawer -->
+    <div class="nav__drawer" id="nav-drawer" aria-hidden="true">
+      <a href="#menu" class="nav__drawer-link">Menu</a>
+      <a href="#story" class="nav__drawer-link">Our Story</a>
+      <a href="#location" class="nav__drawer-link">Find Us</a>
+      <div class="nav__drawer-actions">
+        <a href="https://www.swiggy.com/city/bangalore/the-grill-and-cheese-cafe-frazer-town-central-bangalore-rest269113" target="_blank" rel="noopener noreferrer" class="btn btn--filled-yellow btn--sm" id="mobile-order-btn">Order on Swiggy</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ─────────────────────────────────────────────
+         HERO
+    ───────────────────────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-headline" id="hero">
+      <div class="hero__bg">
+        <img
+          src="grillandcheesheroimg.webp"
+          alt="A spread of Grill &amp; Cheese signature dishes — braised chicken with rice, a loaded burger with fries, and creamy pasta bake on a wooden table"
+          class="hero__img"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="hero__scrim" aria-hidden="true"></div>
+      </div>
+      <div class="hero__content container">
+        <span class="hero__eyebrow">Fraser Town </span>
+        <h1 id="hero-headline" class="hero__headline">
+          Cheese first.<br />Questions <em>later.</em>
+        </h1>
+        <p class="hero__subheadline">
+          Pasta bakes, smash burgers, and plates that don't need a filter. Made fresh, served hot, gone fast.
+        </p>
+        <div class="hero__ctas">
+          <a href="https://www.swiggy.com/city/bangalore/the-grill-and-cheese-cafe-frazer-town-central-bangalore-rest269113" target="_blank" rel="noopener noreferrer" class="btn btn--filled-yellow btn--lg" id="hero-swiggy-btn">
+            Order on Swiggy
+          </a>
+          <a href="#menu" class="btn btn--outline-white btn--lg" id="hero-menu-btn">
+            See What's Cooking
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────
+         TRUST STRIP
+    ───────────────────────────────────────────── -->
+    <section class="trust-strip" aria-label="Highlights">
+      <div class="container">
+        <ul class="trust-strip__list" role="list">
+          <li class="trust-strip__item">
+            <span class="trust-strip__icon" aria-hidden="true">🌿</span>
+            <span>Fresh, Daily</span>
+          </li>
+          <li class="trust-strip__divider" aria-hidden="true">/</li>
+          <li class="trust-strip__item">
+            <span class="trust-strip__icon" aria-hidden="true">🍳</span>
+            <span>Cooked To Order</span>
+          </li>
+          <li class="trust-strip__divider" aria-hidden="true">/</li>
+          <li class="trust-strip__item">
+            <span class="trust-strip__icon" aria-hidden="true">⭐</span>
+            <span>5,000+ Orders</span>
+          </li>
+          <li class="trust-strip__divider" aria-hidden="true">/</li>
+          <li class="trust-strip__item">
+            <span class="trust-strip__icon" aria-hidden="true">🪵</span>
+            <span>Six Tables, No Rush</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────
+         BEST SELLERS
+    ───────────────────────────────────────────── -->
+    <section class="menu-section section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">On The Board</span>
+          <h2 id="menu-heading" class="section-title">What people actually order</h2>
+          <p class="section-subtitle">
+            No filler items, no "seasonal specials" that vanish in a week. This is the lineup, every day.
+          </p>
+        </div>
+
+        <div class="menu-grid" role="list">
+
+          <!-- Card 1 -->
+          <article class="menu-card" role="listitem" id="menu-mac-cheese-burger">
+            <div class="menu-card__img-wrap">
+              <img src="burger.webp" alt="Mac &amp; Cheese Burger — golden crispy mac and cheese patty inside a sesame bun" class="menu-card__img" loading="lazy" decoding="async" />
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__tag">Fan Favourite</span>
+              </div>
+              <h3 class="menu-card__name">Mac &amp; Cheese Burger</h3>
+              <p class="menu-card__desc">A fried block of mac and cheese, stuffed into a toasted bun like it's a patty — because here, it is.</p>
+              <div class="menu-card__footer">
+                <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--xs" id="order-mac-cheese">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="menu-card" role="listitem" id="menu-cheese-pasta-bake">
+            <div class="menu-card__img-wrap">
+              <img src="food1.webp" alt="Four Cheese Pasta Bake — creamy pasta with golden breadcrumb crust in a cast iron skillet" class="menu-card__img" loading="lazy" decoding="async" />
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__tag">Chef's Pick</span>
+              </div>
+              <h3 class="menu-card__name">Four Cheese Pasta Bake</h3>
+              <p class="menu-card__desc">Bechamel, mozzarella, cheddar, parmesan, baked until the top cracks. Comes with garlic bread for the leftover sauce.</p>
+              <div class="menu-card__footer">
+                <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--xs" id="order-pasta-bake">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="menu-card" role="listitem" id="menu-smash-burger">
+            <div class="menu-card__img-wrap">
+              <img src="food3.webp" alt="Double Smash Burger — two beef patties with melted cheese, caramelized onions and special sauce" class="menu-card__img" loading="lazy" decoding="async" />
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__tag">Most Ordered</span>
+              </div>
+              <h3 class="menu-card__name">Double Smash Burger</h3>
+              <p class="menu-card__desc">Two thin patties smashed hard, double American cheese, caramelised onions, house sauce. Fries on the side.</p>
+              <div class="menu-card__footer">
+                <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--xs" id="order-smash">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="menu-card" role="listitem" id="menu-grilled-chicken">
+            <div class="menu-card__img-wrap">
+              <img src="food4.webp" alt="Grilled Chicken Platter — charred chicken breast with mashed potatoes and sautéed greens" class="menu-card__img" loading="lazy" decoding="async" />
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__tag">House Special</span>
+              </div>
+              <h3 class="menu-card__name">Grilled Chicken Platter</h3>
+              <p class="menu-card__desc">Charred chicken breast, garlic mash, greens. The one people order when they're pretending to eat healthy.</p>
+              <div class="menu-card__footer">
+                <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--xs" id="order-grilled">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="menu-card" role="listitem" id="menu-loaded-fries">
+            <div class="menu-card__img-wrap">
+              <img src="burger.webp" alt="Loaded Cheese Fries — crispy fries with cheddar sauce, bacon bits and sour cream" class="menu-card__img" loading="lazy" decoding="async" />
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__tag">Sharing, In Theory</span>
+              </div>
+              <h3 class="menu-card__name">Loaded Cheese Fries</h3>
+              <p class="menu-card__desc">Hand-cut fries under cheddar sauce, bacon bits, and a sour cream drizzle. Order extra napkins.</p>
+              <div class="menu-card__footer">
+                <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--xs" id="order-fries">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="menu-card" role="listitem" id="menu-mushroom-pasta">
+            <div class="menu-card__img-wrap">
+              <img src="food5.webp" alt="Creamy Mushroom Fettuccine — wild mushrooms in cream sauce with parmesan" class="menu-card__img" loading="lazy" decoding="async" />
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__tag">Vegetarian</span>
+              </div>
+              <h3 class="menu-card__name">Creamy Mushroom Fettuccine</h3>
+              <p class="menu-card__desc">Wild mushrooms, cream, garlic, a splash of white wine, parsley, parmesan on top. Bread to mop the bowl.</p>
+              <div class="menu-card__footer">
+                <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--xs" id="order-mushroom">Order</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="menu-section__cta">
+          <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn--filled-black btn--lg" id="see-full-menu-btn">See Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────
+         OUR STORY + AMBIENCE
+    ───────────────────────────────────────────── -->
+    <section class="story-section section" id="story" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="story-grid">
+
+          <!-- Left: Story text -->
+          <div class="story-text">
+            <span class="section-tag">Our Story</span>
+            <h2 id="story-heading" class="section-title story-title">
+              Started in a home kitchen.<br />Never really left.
+            </h2>
+            <div class="story-body">
+              <p>
+                We opened in 2019 with six tables and a short list of recipes that had already been tested on friends and family for years — nothing that needed to perform for a camera, just food that held up on a Tuesday.
+              </p>
+              <p>
+                That's still the bar. Every burger is hand-formed, every pasta is made when you order it, and if a dish doesn't earn its spot on a cold-evening, blanket-on-the-couch kind of night, it doesn't make the menu.
+              </p>
+              <p>
+                We serve a lot more meals now than we did then, but the kitchen runs the same way. More cheese than is strictly necessary, every time.
+              </p>
+            </div>
+            <blockquote class="story-quote">
+              <p>We're not chasing trends — we're just trying to make the food we'd want after a long day.</p>
+              <footer>Imaran, Founder</footer>
+            </blockquote>
+          </div>
+
+          <!-- Right: Ambience visuals -->
+          <div class="story-ambience" aria-label="Cafe ambience photos">
+            <img
+              src="amb3.webp"
+              alt="Warm dining room at Grill and Cheese cafe"
+              class="ambience-img ambience-img--tall"
+              loading="lazy"
+            />
+            <div class="ambience-row">
+              <img
+                src="amb1.webp"
+                alt="Table setting at Grill and Cheese cafe"
+                class="ambience-img ambience-img--half"
+                loading="lazy"
+              />
+              <img
+                src="amb2.webp"
+                alt="Kitchen in action at Grill and Cheese cafe"
+                class="ambience-img ambience-img--half"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+        </div><!-- end story-grid -->
+
+        <!-- Full-width description below the two columns -->
+        <div class="story-body story-body--full">
+          <p>
+            Food energises people, gives our bodies what it needs and keeps us healthy but good food must most importantly be tasty for anyone to enjoy eating it.
+          </p>
+          <p>
+            The primary focus for us at The Grill and Cheese Cafe is to make every dish that we offer, tasty and delectable. A dish that can be savoured till the very last bite.
+          </p>
+          <p>
+            The Grill and Cheese Cafe is a quaint cafe located on Coles road in Frazer Town. A splash of colour and lively interiors make this place exciting. We offer some lip smacking Indo-Continental fusion food that will keep you coming back for more.
+          </p>
+          <p>From short bites to fusion bites and even entrées our extensive menu will surely offer you a variety of appetising dishes for every mood. We offer wraps, rolls, sandwiches, burgers, pastas, tortizzas, rice bowls and steaks. We also have some crispy sides to go along with every type of meal.</p>
+          <p>Our signature dishes will surprise your taste buds with the unique taste that we've been able to offer. We believe in offering freshly cooked, good and tasty food to all the food lovers around us.</p>
+          <p>We love to hear from our happy foodies about their new found love for our cafe and are eager to continue offering great tasting food at great prices.</p>
+        </div>
+
+    <!-- ─────────────────────────────────────────────
+         REVIEWS
+    ───────────────────────────────────────────── -->
+    <section class="reviews-section section" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Word Of Mouth</span>
+          <h2 id="reviews-heading" class="section-title">What regulars say</h2>
+        </div>
+
+        <div class="reviews-grid" role="list">
+
+          <blockquote class="review-card" role="listitem" id="review-1">
+            <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★</div>
+            <p class="review-card__text">
+              The mac &amp; cheese burger ruined my afternoon plans in the best way. Came for lunch, stayed in my head the rest of the day.
+            </p>
+            <footer class="review-card__author">
+              <span class="review-card__name">Meera S.</span>
+              <span class="review-card__detail">11 orders · Frazertown</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card" role="listitem" id="review-2">
+            <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-card__text">
+              No "artisanal" anything on the menu and the food still shows up. Refreshing, honestly. Just consistently good plates.
+            </p>
+            <footer class="review-card__author">
+              <span class="review-card__name">Karthik R.</span>
+              <span class="review-card__detail">6 orders · Frazertown</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card" role="listitem" id="review-3">
+            <div class="review-card__stars" aria-label="5 out of 5 stars">★★★★</div>
+            <p class="review-card__text">
+              The four cheese pasta bake is the reason my diet has a footnote. Worth it every time, and the garlic bread deserves its own mention.
+            </p>
+            <footer class="review-card__author">
+              <span class="review-card__name">Ananya P.</span>
+              <span class="review-card__detail">9 orders · Frazertown</span>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────
+         FINAL CTA
+    ───────────────────────────────────────────── -->
+    <section class="cta-section section" id="cta" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-block">
+          <span class="section-tag">Hungry?</span>
+          <h2 id="cta-heading" class="cta-title">Order's a tap away.</h2>
+          <p class="cta-body">
+            Delivery's quick and the menu's right there. Or come sit down — we've got a table.
+          </p>
+          <div class="cta-actions">
+            <a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer" class="btn btn--filled-yellow btn--lg" id="cta-swiggy-btn">
+              Order on Swiggy
+            </a>
+            <a href="#menu" class="btn btn--outline btn--lg" id="cta-menu-btn">Browse Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────
+         LOCATION & CONTACT
+    ───────────────────────────────────────────── -->
+    <section class="location-section section" id="location" aria-labelledby="location-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Find Us</span>
+          <h2 id="location-heading" class="section-title">Come in, sit down, eat well.</h2>
+        </div>
+
+        <div class="location-grid">
+
+          <!-- Map embed -->
+          <div class="location-map" aria-label="Map showing Grill and Cheese location">
+            <iframe
+              id="location-map-iframe"
+              title="Grill &amp; Cheese location on Google Maps"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.635206395484!2d77.6142788!3d12.995168399999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16f3ed653c3f%3A0x8e83564a5cf8e410!2sGF01%20SMART%20PLAZA%2C%2064%2C%20Coles%20Rd%2C%20Cleveland%20Town%2C%20Fraser%20Town%2C%20Bengaluru%2C%20Karnataka%20560005!5e0!3m2!1sen!2sin!4v1781421970361!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              aria-label="Google Maps — FRAZER TOWN, BANGALORE"
+            ></iframe>
+          </div>
+
+          <!-- Contact details -->
+          <div class="location-details">
+
+            <div class="contact-block" id="contact-address">
+              <span class="contact-block__icon" aria-hidden="true"></span>
+              <div>
+                <strong class="contact-block__label">Address</strong>
+                <p class="contact-block__text">THE GRILL AND CHEESE CAFE
+GF-01 SMART PLAZA 
+NO 64 COLES RD 
+FRAZER TOWN 
+<br />BANGALORE 560005,</p>
+              </div>
+            </div>
+
+            <div class="contact-divider" aria-hidden="true"></div>
+
+            <div class="contact-block" id="contact-hours">
+              <span class="contact-block__icon" aria-hidden="true"></span>
+              <div>
+                <strong class="contact-block__label">Hours</strong>
+                <div class="contact-block__hours">
+                  <div class="hours-row">
+                    <span>Mon – Fri</span>
+                    <span class="hours-mono">11:30 AM – 10:30 PM</span>
+                  </div>
+                  <div class="hours-row">
+                    <span>Sat – Sun</span>
+                    <span class="hours-mono">11:00 AM – 11:00 PM</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-divider" aria-hidden="true"></div>
+
+            <div class="contact-block" id="contact-phone">
+              <a href="https://wa.me/918431731305" target="_blank" class="social-link" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.87 11.87 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648zm11.387-5.464c-.074-.124-.272-.198-.57-.347s-1.758-.868-2.031-.967c-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165s-.347.223-.644.074-1.255-.462-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074 2.095 3.2 5.076 4.487c.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413s.248-1.29.173-1.414z"/></svg>
+          </a>
+              <div>
+                <strong class="contact-block__label">Phone</strong>
+                <a href="https://wa.me/918660083986" class="contact-item"><span></span> +91 84317 31305</a>
+              </div>
+            </div>
+
+            <div class="contact-divider" aria-hidden="true"></div>
+
+            <div class="contact-block" id="contact-instagram">
+              <span class="contact-block__icon" aria-hidden="true"></span>
+              <div>
+                <strong class="contact-block__label">Instagram</strong>
+                <a href="https://www.instagram.com/thegrillandcheesecafe" target="_blank" rel="noopener noreferrer" class="contact-block__link">@thegrillandcheesecafe</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─────────────────────────────────────────────
+       FOOTER
+  ───────────────────────────────────────────── -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Grill &amp; Cheese</span>
+        <p class="footer__tagline">FRAZER TOWN, BANGALORE</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#location">Location</a>
+        <a href="https://www.instagram.com/thegrillandcheesecafe" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </nav>
+      <div class="footer__legal">
+        <p class="footer__copy">© 2025 Grill &amp; Cheese.</p>
+        <nav class="footer__legal-links" aria-label="Legal">
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <span aria-hidden="true">·</span>
+          <a href="privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ─── Mobile nav toggle ───────────────────────
+    const hamburger = document.getElementById('nav-hamburger');
+    const drawer = document.getElementById('nav-drawer');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = drawer.classList.toggle('nav__drawer--open');
+      hamburger.classList.toggle('nav__hamburger--open', isOpen);
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+      drawer.setAttribute('aria-hidden', String(!isOpen));
+    });
+
+    // Close drawer when a drawer link is clicked
+    drawer.querySelectorAll('.nav__drawer-link').forEach(link => {
+      link.addEventListener('click', () => {
+        drawer.classList.remove('nav__drawer--open');
+        hamburger.classList.remove('nav__hamburger--open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        drawer.setAttribute('aria-hidden', 'true');
+      });
+    });
+
+    // ─── Nav shadow on scroll ────────────────────
+    const nav = document.querySelector('.nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav--scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // ─── Smooth reveal on scroll ─────────────────
+    const revealTargets = document.querySelectorAll(
+      '.menu-card, .review-card, .contact-block, .ambience-card, .story-text, .cta-block'
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    revealTargets.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
